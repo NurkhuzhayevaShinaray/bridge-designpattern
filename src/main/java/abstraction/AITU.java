@@ -1,11 +1,10 @@
 package abstraction;
 import implementation.StudentType;
 
-public class AITU implements University{
-    protected StudentType studentType;
+public class AITU extends University{
 
     public AITU(StudentType studentType){
-        this.studentType=studentType;
+        super(studentType);
     }
 
     @Override
@@ -13,8 +12,4 @@ public class AITU implements University{
         System.out.println("AITU accepted "+ studentType.background());
     }
 
-    @Override
-    public StudentType getStudentType() {
-        return studentType;
-    }
 }

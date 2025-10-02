@@ -1,20 +1,14 @@
 package abstraction;
 import implementation.StudentType;
 
-public class KBTU implements University{
-    protected StudentType studentType;
+public class KBTU extends University{
 
     public KBTU(StudentType studentType){
-        this.studentType=studentType;
+        super(studentType);
     }
 
     @Override
     public void accept(StudentType studentType){
         System.out.println("KBTU accepted "+studentType.background());
-    }
-
-    @Override
-    public StudentType getStudentType() {
-        return studentType;
     }
 }
